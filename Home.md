@@ -20,6 +20,8 @@ I was tasked with updating the homepage template that was provided to our team f
 ## Pfizer page (previously menu 1)
 I was tasked in doing the Pfizer page where all of information of mentioned vaccine is in the page. I was also tasked in creating a template for sub page of each vaccines in achieving unity and consistency for all sub pages. 
 
+-Aynsley
+
 ## Sputnik V page (previously menu 2)
 
 ## Sinovac page (previously menu 3)
