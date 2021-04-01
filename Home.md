@@ -23,6 +23,9 @@ I was tasked in doing the Pfizer page where all of information of mentioned vacc
 -Aynsley
 
 ## Sputnik V page (previously menu 2)
+I was tasked in doing the Sputnik V page about the information of the vaccine with the template provided by Aysnley for consistency. I was also tasked in updating minor errors and the inline css for each sub pages.
+
+-Ivan
 
 ## Sinovac page (previously menu 3)
 
