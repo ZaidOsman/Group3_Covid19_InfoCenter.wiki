@@ -13,7 +13,7 @@ This wiki details the steps and processes that the team has taken for this pass 
 
 ## Homepage
 
-I was tasked with updating the homepage template that was provided to our team for this pass task. I added a summary of the website at the start of the webpage. I also added a background image to the first section that detailed the different vaccines. And finally, for the home page, I added a short conclusion section that doubles as a reminder for the viewer. In addition, the homepage was used as reference for all the other pages we have in the website.
+I was tasked with updating the homepage template that was provided to our team for this pass task. I added a summary of the website at the start of the webpage. I also added a background image to the first section that detailed the different vaccines. Two OWID charts was added in the homepage. And finally, for the home page, I added a short conclusion section that doubles as a reminder for the viewer. In addition, the homepage was used as reference for all the other pages we have in the website. The 
 
 -Zaid 
 
@@ -29,8 +29,5 @@ I was tasked in doing the Sputnik V page about the information of the vaccine wi
 
 ## Sinovac page (previously menu 3)
 
-## About the team page (previously menu 4)
+## Registration Page (previously menu 4)
 
-This page is the only page that the entire team collaborated to complete. The team had an extra tab (since we decided to detail only 3 vaccines for this website), so team members Zaid and Joshua put forward the idea of changing it into a about page for the team. In addition to their respective pages, each members of the team updated the about page for their respective profiles.
-
--Zaid 
