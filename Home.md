@@ -28,6 +28,6 @@ I was tasked in doing the Sputnik V page about the information of the vaccine wi
 -Ivan
 
 ## Sinovac page (previously menu 3)
-
+I was tasked in finding the information for Sinovac vaccine with the template provided by Aynsley for consistency. I was also assigned to ensure the other pages information is accurate and detailed.
 ## Registration Page (previously menu 4)
 
