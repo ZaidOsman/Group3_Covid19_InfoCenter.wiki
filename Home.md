@@ -35,7 +35,9 @@ I was tasked in finding the information for Sinovac vaccine with the template pr
 ## Registration Page (previously menu 4)
 We were tasked in making a registration form for vaccination. The form uses PHP to collect and write information into an empty text file. The "submit" button sends the user to a confirmation page which shows the details that they have submitted.
 
--Aynsley 
+-Aynsley and Ivan
 
 ## Confirm Page
 We were tasked to create a confirmation page which uses PHP to display the details after they have filled up and submitted in the registration page. 
+
+- Aynsley and Ivan
